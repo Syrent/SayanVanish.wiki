@@ -1,0 +1,28 @@
+## Event API
+There are 4 available Bukkit events for you to modify or listen to vanish data changes.
+Available events:
+* PreVanishEvent
+  * Event is cancellable
+* PostVanishEvent
+* PreUnVanishEvent
+  * Event is cancellable
+* PostUnVanishEvent
+
+## Vanish/Unvanish a player
+You vanish or unvanish a player using VanishManager
+```kotlin
+VelocityVanishSpigot.instance.vanishManager.vanish(player)
+```
+All usable methods in VanishManager
+```kotlin
+VanishManager#vanish(Player)
+VanishManager#unVanish(Player)
+VanishManager#updateTabState(Player, NativeGameMode)
+VanishManager#hidePlayer(Player)
+VanishManager#setMeta(Player, Boolean)
+VanishManager#addPotionEffects(Player)
+VanishManager#removePotionEffects(Player)
+VanishManager#denyPush(Player)
+VanishManager#allowPush(Player)
+```
+Note: VelocityVanish was created with Kotlin language. You can access everything via Java as well.
