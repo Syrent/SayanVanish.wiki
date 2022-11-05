@@ -1,4 +1,4 @@
-Command | Description
+Placeholder | Description
 -- | --
 %velocityvanish_vanished% | Return "true" if the player is vanished otherwise it will return "false"
 %velocityvanish_count% | Current server vanished player count
