@@ -9,7 +9,7 @@ Available events:
 * PostUnVanishEvent
 
 ## Vanish/Unvanish a player
-You vanish or unvanish a player using VanishManager
+You can vanish or unvanish a player using VanishManager
 ```kotlin
 VelocityVanishSpigot.instance.vanishManager.vanish(player)
 ```
