@@ -4,4 +4,4 @@ Command | Description
 %velocityvanish_count% | Current server vanished player count
 %velocityvanish_online_here% | Show non-vanished server player count
 %velocityvanish_online_total% | Show non-vanished proxy player count
-%velocityvanish_online_<server>% | Show a specific server non-vanished players count
+%velocityvanish_online_[server]% | Show a specific server non-vanished players count
