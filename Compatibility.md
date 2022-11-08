@@ -1,0 +1,23 @@
+# Velocity
+## SayanChat
+* Prevent players to send private message to vanished players
+## ServerListPlus
+* Add plugin placeholders like %velocityvanish_online_total% to ServerListPlus. [Click to see all available placeholders](https://github.com/Syrent/VelocityVanish/wiki/Placeholders)
+
+# Spigot
+## EnhancedVelocity
+* Hide vanished players from the global list
+* Prevent players to use <white>/find</white> on vanished players
+## PlaceholderAPI
+* Access to all placeholders in all plugin messages.
+* Add plugin placeholders like %velocityvanish_online_total% to PlaceholderAPI. [Click to see all available placeholders](https://github.com/Syrent/VelocityVanish/wiki/Placeholders)
+## ProCosmetics
+* Unequip player cosmetics when player is vanished
+* Equip player cosmetics when player is unvanished
+## ProtocolLib
+* Change player name type to spectator whenever player vanishes (Applies to tab and player character)
+## SayanChat
+* Prevent players to send private message to vanished players
+* Prevent players from mention vanished players in chat
+## SquareMap
+* Hide vanished players from map
