@@ -1,4 +1,5 @@
-## Event API
+# Event API
+## Spigot events
 There are 4 available Bukkit events for you to modify or listen to vanish data changes.
 Available events:
 * PreVanishEvent
@@ -7,6 +8,11 @@ Available events:
 * PreUnVanishEvent
   * Event is cancellable
 * PostUnVanishEvent
+## Velocity events
+There are 2 available Velocity events for you to listen to vanish data changes.
+Available events:
+* VelocityVanishEvent
+* VelocityUnVanishEvent
 
 ## Vanish/Unvanish a player
 You can vanish or unvanish a player using VanishManager
