@@ -14,7 +14,7 @@ Available events:
 * VelocityVanishEvent
 * VelocityUnVanishEvent
 
-## Vanish/Unvanish a player
+# Vanish/Unvanish a player
 You can vanish or unvanish a player using VanishManager
 ```kotlin
 VelocityVanishSpigot.instance.vanishManager.vanish(player)
