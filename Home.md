@@ -1,3 +1,21 @@
 # Welcome to the VelocityVanish wiki!
 
 The wiki explains functionality of the plugin as of 3.0.0. If your config looks different or is missing some features, you are using an old version of the plugin. To get the latest version, check [releases](https://github.com/Syrent/VelocityVanish/releases).
+
+## Some features
+* Hide player from the tab list
+* Hide player from all chat/command tab completers
+* Hide player in glist/find if you use [EnhancedVelocity](https://modrinth.com/plugin/enhancedvelocity)
+* Prevent SculkSensors to detect player
+* Invincible player
+* Support all plugins that support SuperVanish or PremiumVanish
+* Prevent push
+* Prevent entities from target player
+* [Compatible with a lot of plugins](https://github.com/Syrent/VelocityVanish/wiki/Compatibility)
+* [Fully functional API](https://github.com/Syrent/VelocityVanish/wiki/API)
+* Hide death message
+* Prevent private messages (Minecraft default private message is not supported)
+* Prevent Redstone signals
+* Prevent item pickup
+* Hide join/quit messages
+* And more...
