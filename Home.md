@@ -18,4 +18,6 @@ The wiki explains the functionality of the plugin as of 3.0.0. If your config lo
 * Prevent Redstone signals
 * Prevent item pickup
 * Hide join/quit messages
+* Silent open containers
+* Level system
 * And more...
