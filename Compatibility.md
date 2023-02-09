@@ -8,6 +8,8 @@
 * Prevent players to use `/find` on vanished players
 
 # Spigot
+## Essentials
+* Plugin will also use EssentialsX vanish API in addition (It causes better compatibility with other plugins)
 ## PlaceholderAPI
 * Access to all placeholders in all plugin messages.
 * Add plugin placeholders like `%velocityvanish_online_total%` to PlaceholderAPI. [Click to see all available placeholders](https://github.com/Syrent/VelocityVanish/wiki/Placeholders)
