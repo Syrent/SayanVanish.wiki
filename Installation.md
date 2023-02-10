@@ -1,5 +1,6 @@
 ## Bukkit/Spigot
-Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into `plugins` folder and restart the server. Dynamic (re)loads at runtime such as `/plugman load VelocityVanish` to load the plugin are fully supported.   
+Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into `plugins` folder and restart the server. Dynamic (re)loads at runtime such as `/plugman load VelocityVanish` to load the plugin are supported.   
+**Warning:** Dynamic (re)loads at runtime may break plugin functionality when `velocity_support` is enabled
     
 **Additional information:**
 * You can change fake join/leave messages from the language file.
