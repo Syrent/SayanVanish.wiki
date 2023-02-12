@@ -10,3 +10,6 @@ X | velocityvanish.action.vanish.onjoin| Vanish player on join | Spigot
 X | velocityvanish.admin.privatemessage | Should players be able to send a private message to vanished players? (All PremiumVanish supported plugins are supported + SayanChat) | Spigot/Velocity
 X | velocityvanish.level.[level] | Set vanish level for player (Players with lower vanish level can't see players with higher vanish level) | Spigot
 X | velocityvanish.bypass.tabcompleter | See vanished plaers in tab completions | Spigot/Velocity
+X | velocityvanish.bypass.prevention.interact | Bypass interact prevention | Spigot
+X | velocityvanish.bypass.prevention.block_break | Bypass block break prevention | Spigot
+X | velocityvanish.bypass.prevention.block_place | Bypass block place prevention | Spigot
