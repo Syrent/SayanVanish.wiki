@@ -13,3 +13,4 @@ X | velocityvanish.bypass.tabcompleter | See vanished plaers in tab completions 
 X | velocityvanish.bypass.prevention.interact | Bypass interact prevention | Spigot
 X | velocityvanish.bypass.prevention.block_break | Bypass block break prevention | Spigot
 X | velocityvanish.bypass.prevention.block_place | Bypass block place prevention | Spigot
+X | velocityvanish.action.fly.onjoin | Enable fly automatically on vanish | Spigot
