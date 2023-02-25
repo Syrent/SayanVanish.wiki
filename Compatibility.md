@@ -3,6 +3,8 @@
 * Prevent players to send private message to vanished players
 ## ServerListPlus
 * Add plugin placeholders like `%velocityvanish_total%` to ServerListPlus. [Click to see all available placeholders](https://github.com/Syrent/VelocityVanish/wiki/Placeholders)
+## MiniMOTD
+* Add support for just-one-more feature
 ## EnhancedVelocity
 * Hide vanished players from the global list
 * Prevent players to use `/find` on vanished players
