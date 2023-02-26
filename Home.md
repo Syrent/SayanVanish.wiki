@@ -17,6 +17,9 @@ The wiki explains the functionality of the plugin as of 3.14.0. If your config l
 * Prevent private messages (Minecraft default private message is not supported)
 * Prevent Redstone signals
 * Prevent item pickup
+* Prevent block place (with permission)
+* Prevent block break (with permission)
+* Prevent interaction (with permission)
 * Hide join/quit messages
 * Silent open containers
 * Level system
