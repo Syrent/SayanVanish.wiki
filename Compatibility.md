@@ -36,6 +36,8 @@
         Name: '${#event.getPlayer().getName() + " left the server"}'
   - Trigger: PostVanishEvent
     Channel: global
+    Conditions:
+      - sendQuitMessage == true
     Embed:
       Color: "#ff0000"
       Author:
