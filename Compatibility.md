@@ -10,7 +10,7 @@
 * Prevent players to use `/find` on vanished players
 
 # Spigot
-## Essentials
+## Essentials & SunLight
 * Plugin will also use EssentialsX vanish API in addition (It causes better compatibility with other plugins)
 ## PlaceholderAPI
 * Access to all placeholders in all plugin messages.
