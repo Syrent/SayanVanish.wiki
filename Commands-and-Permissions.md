@@ -1,7 +1,10 @@
 Command | Permission | Description | Server
 -- | -- | -- | --
-vanish | velocityvanish.command.vanish | Toggle vanish state | Spigot
-vanish reload | velocityvanish.command.reload | Reload plugin | Spigot
+velocityvanish [player] [--silent] [--state [on/off]]  | velocityvanish.command.vanish | Toggle vanish state | Spigot
+velocityvanish fakejoin [player]  | velocityvanish.command.fakejoin | Send fake join message for a player | Spigot
+velocityvanish fakequit [player]  | velocityvanish.command.fakejoin | Send fake join message for a player | Spigot
+velocityvanish setlevel [player]  | velocityvanish.command.setlevel | Set player vanish level | Spigot
+velocityvanish reload | velocityvanish.command.reload | Reload plugin | Spigot
 forcevanish [player] | velocityvanish.command.forcevanish | Force vanish someone (Only works on server switch) | Velocity
 X | velocityvanish.admin.actionbar | Show vanish actionbar to vanished players | Spigot
 X | velocityvanish.admin.admin.notify | Send a message to all players who have permission when someone change vanish state | Spigot
