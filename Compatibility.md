@@ -25,22 +25,8 @@
 * Prevent players from mention vanished players in chat
 ## SquareMap
 * Hide vanished players from map
-## DiscordSRV (With configuration)
-```yml
-  - Trigger: PostUnVanishEvent
-    Channel: global
-    Embed:
-      Color: "#00ff00"
-      Author:
-        ImageUrl: "https://heads.discordsrv.com/head.png?texture={texture}&uuid=${#event.getPlayer().getUniqueId().toString()}&name=${#event.getPlayer().getName()}&overlay"
-        Name: '${#event.getPlayer().getName() + " left the server"}'
-  - Trigger: PostVanishEvent
-    Channel: global
-    Conditions:
-      - sendQuitMessage == true
-    Embed:
-      Color: "#ff0000"
-      Author:
-        ImageUrl: "https://heads.discordsrv.com/head.png?texture={texture}&uuid=${#event.getPlayer().getUniqueId().toString()}&name=${#event.getPlayer().getName()}&overlay"
-        Name: '${#event.getPlayer().getName() + " joined the server"}'
-```
+## DiscordSRV
+* Prevent join/quit message for vanished players
+* Send join/quit message on vanish toggle
+## CMI
+* Prevent join/quit message for vanished players
