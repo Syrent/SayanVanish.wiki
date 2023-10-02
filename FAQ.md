@@ -4,7 +4,7 @@ The plugin is not compatible with Purpur 1.19.4 due to the absence of the latest
 2. Locate and remove the `paper-plugin.yml` file within the JAR.
 This should allow the plugin to function correctly on Purpur 1.19.4.
 
-## Plugin doesn't work on 1.16 and 1.17
+## Plugin Doesn't work on 1.16 and 1.17
 This is because the plugin doesn't support legacy MiniMessage versions, and therefore, it cannot be used on these versions. Consider upgrading your server to the latest Paper version.
 
 ## Plugin Doesn't Work on Java Versions Older Than 17
