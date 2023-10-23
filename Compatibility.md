@@ -29,5 +29,6 @@
 * Prevent join/quit message for vanished players
 * Send join/quit message on vanish toggle
 ## CMI (Not fully supported)
+> [!WARNING]\
 > CMI custom join feature doesn't use Minecraft join message so that may cause some unexpected behaviour
 * Prevent join/quit message for vanished players
