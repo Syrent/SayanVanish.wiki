@@ -1,3 +1,6 @@
+## How can I disable Vanish on join?
+Set `velocityvanish.action.vanish.onjoin` permission to `false` on your account or group using a permission manager plugin like LuckPerms (`/lp user <user> permission set velocityvanish.action.vanish.onjoin false`)
+
 ## Dependency initialization doesn't work on Purpur 1.19.4
 The plugin is not compatible with Purpur 1.19.4 due to the absence of the latest Paper plugin system. To resolve this issue, you can follow these steps:
 1. Open the plugin JAR file using a ZIP archive application like WinRAR.
