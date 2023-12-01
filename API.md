@@ -15,6 +15,7 @@ Available events:
 * VelocityUnVanishEvent
 
 # Vanish/Unvanish a player
+## Spigot
 You can vanish or unvanish a player using VanishManager
 ```kotlin
 VelocityVanishSpigot.instance.vanishManager.vanish(player)
@@ -30,5 +31,9 @@ VanishManager#addPotionEffects(Player)
 VanishManager#removePotionEffects(Player)
 VanishManager#denyPush(Player)
 VanishManager#allowPush(Player)
+```
+## Velocity
+```kotlin
+VelocityVanish.instance.vanishedPlayers
 ```
 Note: VelocityVanish was created with Kotlin language. You can access everything via Java as well.
